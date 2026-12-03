@@ -649,6 +649,13 @@ class DmScreenSettingTab extends PluginSettingTab {
 				desc: 'How many of the rolls you click the players see.',
 				control: { type: 'dropdown', key: 'rolls', defaultValue: '5', options: { 0: 'None', 3: '3', 5: '5', 10: '10' } },
 			},
+			{
+				name: 'More from the same maker',
+				desc: 'DM Screen, Mapsmith Pro, Solo Oracle Pro and Bulkhead, the four paid tools, come together in one bundle on itch.',
+				render: (setting) => {
+					setting.descEl.createDiv().createEl('a', { text: 'The Tabletop Toolkit on itch', href: 'https://bulkhead.bananafest-destiny.com/go/bundle/dm-screen-settings' });
+				},
+			},
 		];
 	}
 	getControlValue(key: string): unknown {
