@@ -653,7 +653,7 @@ class DmScreenSettingTab extends PluginSettingTab {
 				name: 'More from the same maker',
 				desc: 'DM Screen, Mapsmith Pro, Solo Oracle Pro and Bulkhead, the four paid tools, come together in one bundle on itch.',
 				render: (setting) => {
-					setting.descEl.createDiv().createEl('a', { text: 'The Tabletop Toolkit on itch', href: 'https://bulkhead.bananafest-destiny.com/go/bundle/dm-screen-settings' });
+					setting.descEl.createDiv().createEl('a', { text: 'All four paid tools in one bundle on itch', href: 'https://bulkhead.bananafest-destiny.com/go/bundle/dm-screen-settings' });
 				},
 			},
 		];
