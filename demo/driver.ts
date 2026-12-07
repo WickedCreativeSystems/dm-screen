@@ -53,6 +53,8 @@ Borin D7 green
 Goblin 1 I3 red
 Goblin 2 J5 red
 Bugbear K2 orange hidden
+fog
+reveal A1:E8
 \`\`\``;
 
 const LETTER = `---
