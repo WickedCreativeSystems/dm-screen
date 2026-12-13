@@ -2,7 +2,7 @@
 
 Put the table on your players' phones. Start sharing and DM Screen gives you a link and a QR code; your players open it in any phone browser and see whose turn it is, the turn order, the battle map, the clocks and the last rolls, live, as you play from your notes. Nothing to install on their side, no accounts.
 
-DM Screen costs $12 once on itch.io. Without a key, every table works for an hour, so you can try it first.
+DM Screen costs $12 once [on itch.io](https://bulkhead.bananafest-destiny.com/go/dm-screen/readme). Without a key, every table works for an hour, so you can try it first.
 
 It reads what these plugins already do in your notes:
 
